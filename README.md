@@ -16,7 +16,6 @@ The project evaluates memory strategies on GSM8K math problems using a language 
 - `memselect_agent.py` — agent, memory strategies, and evaluation.
 - `live_demo_gradio.py` — interactive comparison demo.
 - `ablation_study.py` — ablation experiments.
-- `MemSelect_Agent_Colab.ipynb` — notebook version of the project.
 
 ## Requirements
 
