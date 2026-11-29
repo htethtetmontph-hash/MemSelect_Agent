@@ -1,0 +1,13 @@
+{
+  "strategy": "utility",
+  "accuracy": 35.0,
+  "ci_low": 15.0,
+  "ci_high": 55.00000000000001,
+  "mem_items": 9,
+  "mem_kb": 23.0,
+  "committed": 9,
+  "removed": 0,
+  "retrieval_sim": 0.3990780785679817,
+  "retrieval_precision": 1.0,
+  "memory_hit_rate": 0.2340740740740741
+}

@@ -1,0 +1,23 @@
+{
+  "42_unfiltered": {
+    "both_correct": 102,
+    "a_only": 24,
+    "b_only": 28,
+    "both_wrong": 46,
+    "p_value": 0.6778086391424605
+  },
+  "42_success": {
+    "both_correct": 100,
+    "a_only": 26,
+    "b_only": 32,
+    "both_wrong": 42,
+    "p_value": 0.5118423084381689
+  },
+  "42_none": {
+    "both_correct": 106,
+    "a_only": 20,
+    "b_only": 27,
+    "both_wrong": 47,
+    "p_value": 0.38169339766321286
+  }
+}
