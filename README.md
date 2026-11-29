@@ -23,3 +23,5 @@ Python 3.10 or newer is recommended. Install the dependencies:
 
 ```bash
 pip install numpy pandas torch datasets sentence-transformers transformers
+
+The project uses the [GSM8K dataset](https://huggingface.co/datasets/openai/gsm8k), loaded automatically from Hugging Face when you run the code.
